@@ -27,3 +27,4 @@ Structured multi-paper review write-ups produced by the paper-audit pipeline: on
 | Run | Area | Window | Papers | Entry |
 |---|---|---|---|---|
 | 2026-12-28 | pharmacology: ivermectin | last 90 days (2026-09-29 to 2026-12-28) | 10 | [run_summary_pharmacology-ivermectin_2026-12-28.md](run_summary_pharmacology-ivermectin_2026-12-28.md) |
+| 2026-12-28 | medicine: migraine | last 90 days (2026-09-30 to 2026-12-29) | 10 | [run_summary_medicine-migraine_2026-12-28.md](run_summary_medicine-migraine_2026-12-28.md) |
