@@ -29,3 +29,17 @@ Structured multi-paper review write-ups produced by the paper-audit pipeline: on
 |---|---|---|---|---|
 | 2026-12-28 | pharmacology: ivermectin | last 90 days (2026-09-29 to 2026-12-28) | 10 | [run_summary_pharmacology-ivermectin_2026-12-28.md](run_summary_pharmacology-ivermectin_2026-12-28.md) |
 | 2026-12-28 | medicine: migraine | last 90 days (2026-09-30 to 2026-12-29) | 10 | [run_summary_medicine-migraine_2026-12-28.md](run_summary_medicine-migraine_2026-12-28.md) |
+
+## Statistics
+
+Per-task and total review outcomes across all pipeline runs, generated from the pipeline run records. Regenerate with `python3 scripts/update_stats.py` (reads `~/AI/paper-audit-pipeline/runs`; override with `--runs-dir`).
+
+<!-- STATS:START -->
+| Task | Papers reviewed | Major revisions |
+|---|---|---|
+| pharmacology: sertraline (2026-12-28) | 5 | 5 |
+| pharmacology: ivermectin (2026-12-28) | 10 | 2 |
+| medicine: migraine (2026-12-28) | 10 | 5 |
+| single submitted article: Hunter 2026, Journal of Gender Studies (2026-12-29) | 1 | 1 |
+| **Total** | **26** | **13** |
+<!-- STATS:END -->
