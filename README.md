@@ -6,6 +6,7 @@ Private archive of peer-review reports and paper audits.
 
 | Paper | Review | Cover letter |
 |---|---|---|
+| Li et al., *arXiv* 2026 (arXiv 2612.12088) — A Parametric Bootstrap Sequential Test for Vaccine Efficacy Under Heteroscedastic Null Transformations | [peer_review_arXiv2612.12088_Li_arXiv2026.md](peer_review_arXiv2612.12088_Li_arXiv2026.md) | [cover_letter_to_editor_arXiv2612.12088.md](cover_letter_to_editor_arXiv2612.12088.md) |
 | Zhao et al., *arXiv* 2026 (arXiv 2612.06774) — Decomposing time-varying rotavirus vaccine efficacy to quantify the impact of naturally acquired immunity: a re-analysis of the Rotasiil trial in Niger | [peer_review_arXiv2612.06774_Zhao_arXiv2026.md](peer_review_arXiv2612.06774_Zhao_arXiv2026.md) | [cover_letter_to_editor_arXiv2612.06774.md](cover_letter_to_editor_arXiv2612.06774.md) |
 | Chen et al., *arXiv* 2026 (arXiv 2612.23568) — VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale | [peer_review_arXiv2612.23568_Chen_arXiv2026.md](peer_review_arXiv2612.23568_Chen_arXiv2026.md) | [cover_letter_to_editor_arXiv2612.23568.md](cover_letter_to_editor_arXiv2612.23568.md) |
 | Hwang et al., *Frontiers in immunology* 2026;17:1925901 (PMID 42984677 / PMC13731206) — A novel HPV mRNA vaccine candidate: immunogenicity and definition of immune correlates of protection | [peer_review_PMC13731206_Hwang_Frontiersinimmunology2026.md](peer_review_PMC13731206_Hwang_Frontiersinimmunology2026.md) | [cover_letter_to_editor_PMC13731206.md](cover_letter_to_editor_PMC13731206.md) |
