@@ -39,6 +39,7 @@ Structured multi-paper review write-ups produced by the paper-audit pipeline: on
 |---|---|---|---|---|
 | 2026-12-28 | pharmacology: ivermectin | last 90 days (2026-09-29 to 2026-12-28) | 10 | [run_summary_pharmacology-ivermectin_2026-12-28.md](run_summary_pharmacology-ivermectin_2026-12-28.md) |
 | 2026-12-28 | medicine: migraine | last 90 days (2026-09-30 to 2026-12-29) | 10 | [run_summary_medicine-migraine_2026-12-28.md](run_summary_medicine-migraine_2026-12-28.md) |
+| 2026-12-29 | medicine: vaccines | last 90 days (2026-09-30 to 2026-12-29) | 10 | [run_summary_medicine-vaccines_2026-12-29.md](run_summary_medicine-vaccines_2026-12-29.md) |
 
 ## Statistics
 
@@ -51,5 +52,6 @@ Per-task and total review outcomes across all pipeline runs, generated from the 
 | pharmacology: ivermectin (2026-12-28) | 10 | 2 |
 | medicine: migraine (2026-12-28) | 10 | 5 |
 | single submitted article: Hunter 2026, Journal of Gender Studies (2026-12-29) | 1 | 1 |
-| **Total** | **26** | **13** |
+| medicine: vaccines (2026-12-29) | 10 | 10 |
+| **Total** | **36** | **23** |
 <!-- STATS:END -->
